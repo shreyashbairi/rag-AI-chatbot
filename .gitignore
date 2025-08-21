@@ -1,0 +1,28 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtualenv
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# ChromaDB persistence (large folder)
+backup/
+
+
+# Generated data files
+chunks.jsonl
+clean_docs.jsonl
+persianhorizon.WordPress.2025-07-26.xml
+
+# macOS
+.DS_Store
+
+# IDEs/editors
+.vscode/
+.idea/
